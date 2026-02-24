@@ -1,0 +1,19 @@
+# Copy to terraform.tfvars and set values. terraform.tfvars is gitignored.
+
+repository_name        = "my-repo"
+repository_description = "My repository from Terraform"
+repository_visibility  = "private" # "public" or "private"
+repository_auto_init   = true
+
+file_path              = "README.md"
+readme_content         = "# my-repo\n"
+readme_commit_message  = "Initial commit"
+
+default_branch         = "main"
+branches               = ["dev", "test"]
+
+# Branch protection (requires GitHub Pro for private repos)
+enable_branch_protection        = false  # Set to true after initial apply
+required_approving_review_count = 1
+require_code_owner_reviews      = false
+enforce_admins                  = true
